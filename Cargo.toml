@@ -1,13 +1,10 @@
 [workspace]
+# The prebuilt engine crates are taken from crates.io on this branch (PATCHES.md).
+exclude = ["crates/lib-*"]
 resolver = "2"
 members = [
     "crates/pglite-sys",
     "crates/pglite",
-    "crates/lib-aarch64-apple-darwin",
-    "crates/lib-x86_64-apple-darwin",
-    "crates/lib-x86_64-unknown-linux-gnu",
-    "crates/lib-aarch64-unknown-linux-gnu",
-    "crates/lib-x86_64-pc-windows-gnu",
     "examples",
 ]
 
