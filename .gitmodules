@@ -1,3 +1,0 @@
-[submodule "postgres-pglite"]
-	path = postgres-pglite
-	url = git@github.com:electric-sql/postgres-pglite.git
